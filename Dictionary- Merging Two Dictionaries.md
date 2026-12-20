@@ -11,8 +11,18 @@ To write a Python program that merges **two dictionaries** and combines their ke
 
 ## 🧾 Program
 
-Add code here
+def merge():
 
+dict1 = {'a': 10, 'b': 20}
+
+dict2 = {'c': 30, 'd': 40}
+
+dict3 = {**dict1, **dict2}
+
+print("Merged dictionary:", dict3)
+
+merge()
 ## Output
-
+Merged dictionary: {'a': 10, 'b': 20, 'c': 30, 'd': 40}
 ## Result
+Thus, the Python program to calculate the area of a circle using a class and object was executed successfully.
